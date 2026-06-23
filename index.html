@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高雄建築地標與空間美學</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        .card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background-color: #ddd;
+        }
+        .card-content {
+            padding: 1.5rem;
+        }
+        .card-content h3 {
+            margin-top: 0;
+            color: #1e3c72;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #2a5298;
+            color: white;
+            padding: 0.5rem 1rem;
+            text-decoration: none;
+            border-radius: 4px;
+            margin-top: 1rem;
+        }
+        .btn:hover {
+            background-color: #1e3c72;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: #222;
+            color: white;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>高雄建築地標與空間美學</h1>
+        <p>探索港都現代建築與室內空間的交織之美</p>
+    </header>
+
+    <div class="container">
+        <div class="grid">
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_BFFlWlLbpJhPW_EYSqdMRc5ULqxwrLA4mC0InYhmbg&s=10" alt="衛武營">
+                <div class="card-content">
+                    <h3>衛武營國家藝術文化中心</h3>
+                    <p>全球最大單一屋頂劇院，宛如音浪般的流暢流線型建築設計。</p>
+                    <a href="p1.html" class="btn">查看詳細介紹</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://cc.tvbs.com.tw/img/program/upload/2023/02/16/20230216153124-69c99f47.jpg">
+                <div class="card-content">
+                    <h3>高雄港旅運中心</h3>
+                    <p>全台唯一全合流流線型銀白色巨輪建築，高港重工業美學新地標。</p>
+                    <a href="p2.html" class="btn">查看詳細介紹</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?w=500" alt="大東文化藝術中心">
+                <div class="card-content">
+                    <h3>大東文化藝術中心</h3>
+                    <p>薄膜透光漏斗建築，完美結合在地文化與現代室內半戶外空間。</p>
+                    <a href="p3.html" class="btn">查看詳細介紹</a>
+                </div>
+            </div>
+
+            <div class="card" style="border: 2px dashed #2a5298;">
+                <div class="card-content" style="padding-top: 2.5rem;">
+                    <h3>📖 學習心得區塊</h3>
+                    <p>網頁設計與網頁前端工程實務課程的學習歷程與技術收穫總結。</p>
+                    <a href="reflection.html" class="btn" style="background-color: #e67e22;">進入心得分享</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 個人網頁設計作業. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
